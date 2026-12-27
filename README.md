@@ -12,15 +12,11 @@ Manage pagination, search and selection with React hooks. Keep your own list com
 
 ## Preview
 
-| Contacts | Choose two contacts | Search without accents | Create a contact |
-|:-:|:-:|:-:|:-:|
-| ![20/60](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-list.png) | ![✓ 2](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-selection.png) | ![Lucia](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-search.png) | ![Ana Gil](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-form.png) |
+[View screenshots on GitHub](https://github.com/elber-code/ex-list/tree/main/screenshots)
+
+![Contacts and multiple selection](./screenshots/selection.png)
 
 The demo starts with 60 contacts. Searching for `Lucia` finds all five entries for Lucía. Saving Ana Gil clears the filter and reloads once. Scroll to load 40 of 61 contacts. The panel below the list shows the last action and request count.
-
-| After saving | Load more |
-|:-:|:-:|
-| ![20/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-created.png) | ![40/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-page.png) |
 
 ## Installation
 
@@ -251,13 +247,25 @@ const query = useExDebounce(search, 300)
 
 Read `profile.data`, `loading` and `error`. Manual requests can use `retry()`. Cancellation discards late results. Only list requests receive an AbortSignal. No persistent cache or automatic scroll restoration.
 
+## Screenshots
+
+![First page](./screenshots/list.png)
+
+![Search](./screenshots/search.png)
+
+![New contact](./screenshots/form.png)
+
+![After saving](./screenshots/created.png)
+
+![Next page](./screenshots/page.png)
+
 ## Compatibility and development
 
 17 scenarios passed on each platform with Expo Go, React Native 0.88.2 and simulated data. The tests used real list components and simulated backend responses.
 
-| Android | iOS |
-|:-:|:-:|
-| ![Android](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-android.png) | ![iOS](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-ios.png) |
+![Android](./screenshots/android.png)
+
+![iOS](./screenshots/ios.png)
 
 ```bash
 npm ci

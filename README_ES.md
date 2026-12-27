@@ -12,15 +12,11 @@ Gestiona paginación, búsqueda y selección con hooks de React. Conserva tu com
 
 ## Vista previa
 
-| Contactos | Seleccionar dos contactos | Buscar sin acentos | Crear un contacto |
-|:-:|:-:|:-:|:-:|
-| ![20/60](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-list.png) | ![✓ 2](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-selection.png) | ![Lucia](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-search.png) | ![Ana Gil](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-form.png) |
+[Ver capturas en GitHub](https://github.com/elber-code/ex-list/tree/main/screenshots)
+
+![Contactos y selección múltiple](./screenshots/selection.png)
 
 La demo empieza con 60 contactos. Buscar `Lucia` encuentra las cinco entradas de Lucía. Al guardar a Ana Gil, se limpia el filtro y se vuelve a consultar una sola vez. Al desplazarte verás 40 de 61 contactos. El panel inferior muestra la última acción y el número de consultas.
-
-| Después de guardar | Cargar más |
-|:-:|:-:|
-| ![20/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-created.png) | ![40/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-page.png) |
 
 ## Instalación
 
@@ -251,13 +247,25 @@ const query = useExDebounce(search, 300)
 
 Consulta `profile.data`, `loading` y `error`. Puedes repetir consultas manuales con `retry()`. Cancelar descarta respuestas tardías. Solo las consultas de lista reciben AbortSignal. No hay caché persistente ni restauración automática del desplazamiento.
 
+## Capturas
+
+![Primera página](./screenshots/list.png)
+
+![Búsqueda](./screenshots/search.png)
+
+![Nuevo contacto](./screenshots/form.png)
+
+![Después de guardar](./screenshots/created.png)
+
+![Página siguiente](./screenshots/page.png)
+
 ## Compatibilidad y desarrollo
 
 Pasaron 17 escenarios por plataforma con Expo Go, React Native 0.88.2 y datos simulados. Las pruebas usaron componentes reales de listas y respuestas de backend simuladas.
 
-| Android | iOS |
-|:-:|:-:|
-| ![Android](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-android.png) | ![iOS](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-ios.png) |
+![Android](./screenshots/android.png)
+
+![iOS](./screenshots/ios.png)
 
 ```bash
 npm ci
