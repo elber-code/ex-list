@@ -1,6 +1,6 @@
 {
   "name": "@elberpg/ex-list",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Headless React hooks for paginated lists, requests and refresh on focus in Expo, React Native and web.",
   "main": "./lib/index.js",
   "module": "./lib/index.mjs",
@@ -17,7 +17,6 @@
     "lib/",
     "src/",
     "README_ES.md",
-    "screenshots/",
     "LICENSE",
     "CHANGELOG.md"
   ],

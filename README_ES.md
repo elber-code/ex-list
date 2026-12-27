@@ -6,7 +6,7 @@ Gestiona paginación, búsqueda y selección con hooks de React. Conserva tu com
 [![license](https://img.shields.io/npm/l/@elberpg/ex-list.svg)](./LICENSE)
 [![platform](https://img.shields.io/badge/platform-React%20Native%20%7C%20Expo-blue.svg)](https://reactnative.dev)
 
-> **English docs** · [README.md](./README.md)
+> **English docs** · [README.md](https://github.com/elber-code/ex-list/blob/main/README.md)
 
 ---
 
@@ -14,13 +14,13 @@ Gestiona paginación, búsqueda y selección con hooks de React. Conserva tu com
 
 | Contactos | Seleccionar dos contactos | Buscar sin acentos | Crear un contacto |
 |:-:|:-:|:-:|:-:|
-| ![20/60](./screenshots/list.png) | ![✓ 2](./screenshots/selection.png) | ![Lucia](./screenshots/search.png) | ![Ana Gil](./screenshots/form.png) |
+| ![20/60](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-list.png) | ![✓ 2](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-selection.png) | ![Lucia](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-search.png) | ![Ana Gil](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-form.png) |
 
 La demo empieza con 60 contactos. Buscar `Lucia` encuentra las cinco entradas de Lucía. Al guardar a Ana Gil, se limpia el filtro y se vuelve a consultar una sola vez. Al desplazarte verás 40 de 61 contactos. El panel inferior muestra la última acción y el número de consultas.
 
 | Después de guardar | Cargar más |
 |:-:|:-:|
-| ![20/61](./screenshots/created.png) | ![40/61](./screenshots/page.png) |
+| ![20/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-created.png) | ![40/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-page.png) |
 
 ## Instalación
 
@@ -257,7 +257,7 @@ Pasaron 17 escenarios por plataforma con Expo Go, React Native 0.88.2 y datos si
 
 | Android | iOS |
 |:-:|:-:|
-| ![Android](./screenshots/android.png) | ![iOS](./screenshots/ios.png) |
+| ![Android](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-android.png) | ![iOS](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-ios.png) |
 
 ```bash
 npm ci

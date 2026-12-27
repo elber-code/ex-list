@@ -6,7 +6,7 @@ Manage pagination, search and selection with React hooks. Keep your own list com
 [![license](https://img.shields.io/npm/l/@elberpg/ex-list.svg)](./LICENSE)
 [![platform](https://img.shields.io/badge/platform-React%20Native%20%7C%20Expo-blue.svg)](https://reactnative.dev)
 
-> **Spanish docs** · [README_ES.md](./README_ES.md)
+> **Spanish docs** · [README_ES.md](https://github.com/elber-code/ex-list/blob/main/README_ES.md)
 
 ---
 
@@ -14,13 +14,13 @@ Manage pagination, search and selection with React hooks. Keep your own list com
 
 | Contacts | Choose two contacts | Search without accents | Create a contact |
 |:-:|:-:|:-:|:-:|
-| ![20/60](./screenshots/list.png) | ![✓ 2](./screenshots/selection.png) | ![Lucia](./screenshots/search.png) | ![Ana Gil](./screenshots/form.png) |
+| ![20/60](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-list.png) | ![✓ 2](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-selection.png) | ![Lucia](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-search.png) | ![Ana Gil](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-form.png) |
 
 The demo starts with 60 contacts. Searching for `Lucia` finds all five entries for Lucía. Saving Ana Gil clears the filter and reloads once. Scroll to load 40 of 61 contacts. The panel below the list shows the last action and request count.
 
 | After saving | Load more |
 |:-:|:-:|
-| ![20/61](./screenshots/created.png) | ![40/61](./screenshots/page.png) |
+| ![20/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-created.png) | ![40/61](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-page.png) |
 
 ## Installation
 
@@ -257,7 +257,7 @@ Read `profile.data`, `loading` and `error`. Manual requests can use `retry()`. C
 
 | Android | iOS |
 |:-:|:-:|
-| ![Android](./screenshots/android.png) | ![iOS](./screenshots/ios.png) |
+| ![Android](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-android.png) | ![iOS](https://raw.githubusercontent.com/elber-code/ex-list/main/screenshots/v101-ios.png) |
 
 ```bash
 npm ci
