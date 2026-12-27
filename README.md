@@ -12,11 +12,15 @@ Manage pagination, search and selection with React hooks. Keep your own list com
 
 ## Preview
 
-| First page | Load more | After saving | Search |
+| Contacts | Choose two contacts | Search without accents | Create a contact |
 |:-:|:-:|:-:|:-:|
-| ![20/60](./screenshots/list.png) | ![40/60](./screenshots/page.png) | ![20/61](./screenshots/created.png) | ![1/1](./screenshots/search.png) |
+| ![20/60](./screenshots/list.png) | ![✓ 2](./screenshots/selection.png) | ![Lucia](./screenshots/search.png) | ![Ana Gil](./screenshots/form.png) |
 
-The demo loads 20 rows at a time. Canceling keeps the second page. Saving adds one row, triggers one request and returns to the top. The demo controls the scroll position.
+The demo starts with 60 contacts. Searching for `Lucia` finds all five entries for Lucía. Saving Ana Gil clears the filter and reloads once. Scroll to load 40 of 61 contacts. The panel below the list shows the last action and request count.
+
+| After saving | Load more |
+|:-:|:-:|
+| ![20/61](./screenshots/created.png) | ![40/61](./screenshots/page.png) |
 
 ## Installation
 

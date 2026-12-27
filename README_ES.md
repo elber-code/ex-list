@@ -12,11 +12,15 @@ Gestiona paginación, búsqueda y selección con hooks de React. Conserva tu com
 
 ## Vista previa
 
-| Primera página | Cargar más | Después de guardar | Búsqueda |
+| Contactos | Seleccionar dos contactos | Buscar sin acentos | Crear un contacto |
 |:-:|:-:|:-:|:-:|
-| ![20/60](./screenshots/list.png) | ![40/60](./screenshots/page.png) | ![20/61](./screenshots/created.png) | ![1/1](./screenshots/search.png) |
+| ![20/60](./screenshots/list.png) | ![✓ 2](./screenshots/selection.png) | ![Lucia](./screenshots/search.png) | ![Ana Gil](./screenshots/form.png) |
 
-La demo carga 20 filas por página. Cancelar conserva la segunda página. Guardar agrega una fila, hace una sola consulta y vuelve al inicio. La demo controla la posición del desplazamiento.
+La demo empieza con 60 contactos. Buscar `Lucia` encuentra las cinco entradas de Lucía. Al guardar a Ana Gil, se limpia el filtro y se vuelve a consultar una sola vez. Al desplazarte verás 40 de 61 contactos. El panel inferior muestra la última acción y el número de consultas.
+
+| Después de guardar | Cargar más |
+|:-:|:-:|
+| ![20/61](./screenshots/created.png) | ![40/61](./screenshots/page.png) |
 
 ## Instalación
 
